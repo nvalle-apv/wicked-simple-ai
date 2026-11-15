@@ -1,0 +1,34 @@
+# wickedsimpleai.com
+
+One-page static site for **Wicked Simple AI** – practical AI help for North Shore small businesses.
+
+No build step: plain HTML/CSS, self-hosted fonts. Vercel serves the repo root as-is.
+
+## Files
+
+| Path | What it is |
+|---|---|
+| `index.html` | The whole site (styles inline) |
+| `404.html` | Not-found page |
+| `assets/` | Headshot and self-hosted fonts (Bricolage Grotesque, Inter – both SIL OFL) |
+| `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png` | Spark-and-wave icon |
+| `og-image.png` | Preview image shown when the link is shared |
+| `robots.txt`, `sitemap.xml` | For search engines |
+| `vercel.json` | Caching for `/assets` |
+
+## Deploy (one-time)
+
+1. **Vercel:** Add New → Project → import this repo. Framework preset: **Other**. No build command, output directory = root. Deploy.
+2. **Domain:** Project → Settings → Domains → add `wickedsimpleai.com` and `www.wickedsimpleai.com`. Set one to redirect to the other.
+3. **Porkbun DNS** (Domain Management → DNS): delete Porkbun's default parking records, then add
+   - `A` record, host blank / `@`, value from Vercel's domain card (usually `76.76.21.21`)
+   - `CNAME` record, host `www`, value = the project-specific target on Vercel's domain card
+4. **Email (Google Workspace):** Admin console → Account → Domains → add `wickedsimpleai.com`, verify it with the TXT record Google gives you, add Google's MX record and SPF TXT in Porkbun, turn on DKIM. Then Directory → Users → your account → add alternate email `hello@wickedsimpleai.com`. In Gmail: Settings → Accounts → Send mail as → add `hello@wickedsimpleai.com` with **Treat as an alias** ticked.
+
+After that, every push to `main` redeploys automatically.
+
+## Editing
+
+- Prices, packages and copy are plain text in `index.html`.
+- Booking buttons are `mailto:hello@wickedsimpleai.com` links. To switch to a booking page, replace those `href`s.
+- Update `lastmod` in `sitemap.xml` after meaningful content changes.
