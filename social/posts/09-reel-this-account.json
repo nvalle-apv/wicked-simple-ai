@@ -2,7 +2,48 @@
   "id": "09-reel-this-account",
   "slot": "Behind the scenes (reel)",
   "publish": "2027-01-09",
-  "alt": "Reel cover: I built a system that runs this account.",
+  "alt": "Reel of six text screens: I built a system that runs this account. Every Friday, AI drafts next week's posts. I spend about 15 minutes checking and fixing. Approved posts get scheduled for the week. Any chore that follows a pattern can work like this. wickedsimpleai.com.",
+  "scenes": [
+    {
+      "type": "reel-screen",
+      "eyebrow": "Behind the scenes",
+      "title": "I built a system that runs *this account*",
+      "seconds": 3.5
+    },
+    {
+      "type": "reel-screen",
+      "eyebrow": "Step 1",
+      "title": "Every Friday, AI drafts *next week's posts*",
+      "sub": "Captions, slides and alt text, in my brand.",
+      "seconds": 3.5
+    },
+    {
+      "type": "reel-screen",
+      "eyebrow": "Step 2",
+      "title": "I spend about *15 minutes* checking and fixing",
+      "sub": "Nothing goes out without me.",
+      "seconds": 3.5
+    },
+    {
+      "type": "reel-screen",
+      "eyebrow": "Step 3",
+      "title": "Approved posts get *scheduled* for the week",
+      "seconds": 3.5
+    },
+    {
+      "type": "reel-screen",
+      "eyebrow": "The trick",
+      "title": "Any chore that *follows a pattern* can work like this",
+      "sub": "Quotes, follow-ups, review replies, reminders.",
+      "seconds": 4
+    },
+    {
+      "type": "reel-end",
+      "title": "Practical AI tips, *every week*",
+      "sub": "For busy North Shore businesses, in plain English.",
+      "seconds": 4
+    }
+  ],
   "slides": [
     {
       "type": "reel-cover",
@@ -11,7 +52,7 @@
       "sub": "15 minutes a week. Here's how."
     }
   ],
-  "script": "# Reel script: \"I built a system that runs this account\" (about 30 seconds)\n\nNo face and no voice needed: a screen recording with text on screen. Record on your phone or laptop, then add the text in Instagram's reel editor. Use the cover image (01.jpg) as the reel cover.\n\n| Time | Screen recording | Text on screen |\n| --- | --- | --- |\n| 0-3s | This account's profile grid | \"This account mostly runs itself.\" |\n| 3-9s | The weekly drafts arriving in your inbox | \"Every Friday, AI drafts next week's posts.\" |\n| 9-15s | Scrolling through the slides | \"Captions, slides and alt text, in my brand.\" |\n| 15-22s | Editing a caption, then approving | \"I spend about 15 minutes checking and fixing. Nothing goes out without me.\" |\n| 22-28s | The week's posts scheduled in Meta Business Suite | \"Then it's scheduled for the week.\" |\n| 28-30s | Plain end card | \"wickedsimpleai.com\" |\n\nMusic: any calm track from Instagram's library, low volume.\n",
+  "script": "# Reel: \"I built a system that runs this account\" (about 22 seconds)\n\nreel.mp4 is ready to upload: six text screens with short fades, no face, no voice. In Instagram, add a calm track from the music library at low volume, and pick 01.jpg as the cover.\n\n| Screen | Text | Seconds |\n| --- | --- | --- |\n| 1 | I built a system that runs this account | 3.5 |\n| 2 | Every Friday, AI drafts next week's posts | 3.5 |\n| 3 | I spend about 15 minutes checking and fixing | 3.5 |\n| 4 | Approved posts get scheduled for the week | 3.5 |\n| 5 | Any chore that follows a pattern can work like this | 4 |\n| 6 | wickedsimpleai.com | 4 |\n\nTo change the wording, edit the scenes in posts/09-reel-this-account.json and re-render.\n",
   "caption": "This account mostly runs itself.\n\nEvery Friday, AI drafts the next week's posts: captions, slides, the lot. I spend about 15 minutes reading, fixing and approving. Nothing goes out without me.\n\nThat's the idea: let the computer do the busywork, keep the human in charge. You can do the same with any weekly chore that follows a pattern.\n\nwickedsimpleai.com\nHablo español · Falo português",
   "hashtags": [
     "#NorthShoreMA",

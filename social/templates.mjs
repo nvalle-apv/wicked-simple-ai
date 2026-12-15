@@ -155,11 +155,15 @@ const bodies = {
     ${s.sub ? `<p class="sub">${md(s.sub)}</p>` : ''}`,
 };
 
+// Reel screens: one line of text per screen, stitched into a video by render.mjs.
+bodies['reel-screen'] = bodies['reel-cover'];
+bodies['reel-end'] = bodies.cta;
+
 export function renderSlide(slide, ctx) {
   const body = bodies[slide.type];
   if (!body) throw new Error(`Unknown slide type "${slide.type}" in post ${ctx.post.id}`);
-  const inverse = slide.type === 'cta';
-  const reel = slide.type === 'reel-cover';
+  const inverse = slide.type === 'cta' || slide.type === 'reel-end';
+  const reel = slide.type.startsWith('reel');
   const showCount = ctx.total > 1 && !reel;
   // On the navy closing slide the mark stays off (brand rule: keep the mark off navy grounds).
   const brand = inverse

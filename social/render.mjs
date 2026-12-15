@@ -10,6 +10,7 @@ import { readFileSync, readdirSync, mkdirSync, writeFileSync, rmSync } from 'nod
 import { dirname, join } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { createRequire } from 'node:module';
+import { spawnSync } from 'node:child_process';
 import { renderSlide } from './templates.mjs';
 
 // createRequire also finds a globally installed Playwright (NODE_PATH), which ESM import does not.
@@ -32,6 +33,37 @@ const assets = {
 
 const browser = await chromium.launch();
 const page = await browser.newPage({ deviceScaleFactor: 1 });
+const tmp = join(outDir, `.slide-${process.pid}.html`);
+
+async function shoot(slide, ctx, path, type) {
+  const vertical = slide.type.startsWith('reel');
+  await page.setViewportSize(vertical ? { width: 1080, height: 1920 } : { width: 1080, height: 1350 });
+  // Written inside the repo so relative font and image paths resolve.
+  writeFileSync(tmp, renderSlide(slide, ctx));
+  await page.goto(pathToFileURL(tmp).href);
+  await page.evaluate(() => document.fonts.ready);
+  await page.evaluate(() => window.fitText && window.fitText());
+  await page.screenshot(type === 'png' ? { path, type } : { path, type, quality: 92 });
+}
+
+// Stitches text screens into a silent 1080 x 1920 MP4 with short fades through white (no overlapping text) (needs ffmpeg).
+function stitch(frames, durations, dest) {
+  const fade = 0.4;
+  const args = ['-y', '-loglevel', 'error'];
+  frames.forEach((f, i) => args.push('-loop', '1', '-t', String(durations[i]), '-i', f));
+  const parts = [];
+  let last = '[0:v]';
+  let offset = 0;
+  for (let i = 1; i < frames.length; i++) {
+    offset += durations[i - 1] - fade;
+    const label = i === frames.length - 1 ? '[v]' : `[x${i}]`;
+    parts.push(`${last}[${i}:v]xfade=transition=fadewhite:duration=${fade}:offset=${offset.toFixed(2)}${label}`);
+    last = label;
+  }
+  args.push('-filter_complex', parts.join(';'), '-map', '[v]', '-r', '30', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', dest);
+  const run = spawnSync('ffmpeg', args, { stdio: 'inherit' });
+  if (run.status !== 0) throw new Error('ffmpeg failed while making ' + dest);
+}
 
 for (const file of files) {
   const post = JSON.parse(readFileSync(join(postsDir, file), 'utf8'));
@@ -40,17 +72,20 @@ for (const file of files) {
   const total = post.slides.length;
 
   for (const [i, slide] of post.slides.entries()) {
-    const size = slide.type === 'reel-cover' ? { width: 1080, height: 1920 } : { width: 1080, height: 1350 };
-    await page.setViewportSize(size);
-    const html = renderSlide(slide, { index: i + 1, total, post, assets });
-    // Write next to the repo root so relative font and image paths resolve.
-    const tmp = join(outDir, `.slide-${process.pid}.html`);
-    writeFileSync(tmp, html);
-    await page.goto(pathToFileURL(tmp).href);
-    await page.evaluate(() => document.fonts.ready);
-    await page.evaluate(() => window.fitText && window.fitText());
     const name = String(i + 1).padStart(2, '0') + '.jpg';
-    await page.screenshot({ path: join(dir, name), type: 'jpeg', quality: 92 });
+    await shoot(slide, { index: i + 1, total, post, assets }, join(dir, name), 'jpeg');
+  }
+
+  if (post.scenes) {
+    const sceneDir = join(dir, 'scenes');
+    mkdirSync(sceneDir, { recursive: true });
+    const frames = [];
+    for (const [i, scene] of post.scenes.entries()) {
+      const path = join(sceneDir, String(i + 1).padStart(2, '0') + '.png');
+      await shoot(scene, { index: i + 1, total: post.scenes.length, post, assets }, path, 'png');
+      frames.push(path);
+    }
+    stitch(frames, post.scenes.map((s) => s.seconds || 3.5), join(dir, 'reel.mp4'));
   }
 
   const caption = [post.caption.trim(), '', post.hashtags.join(' ')].join('\n');
@@ -61,4 +96,4 @@ for (const file of files) {
 }
 
 await browser.close();
-rmSync(join(outDir, `.slide-${process.pid}.html`), { force: true });
+rmSync(tmp, { force: true });
