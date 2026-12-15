@@ -1,0 +1,46 @@
+{
+  "id": "06-estimate-email-prompt",
+  "slot": "Try this today",
+  "publish": "2027-01-04",
+  "alt": "Carousel: Turn messy job notes into a clean estimate email. Includes a copy-and-paste prompt, sample notes and the email AI drafted from them.",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Try this today",
+      "title": "Turn messy job notes into a *clean estimate email*",
+      "sub": "Two minutes instead of twenty. You keep the prices, AI does the writing."
+    },
+    {
+      "type": "prompt",
+      "title": "Copy this, fill in the blanks",
+      "prompt": "Turn my notes into a friendly estimate email to [customer first name]. Short paragraphs. List each item with its price, then the total. End by asking which day works to book. Use my prices exactly as written.\n\nMy notes: [paste your notes]"
+    },
+    {
+      "type": "compare",
+      "title": "What *comes back*",
+      "beforeLabel": "Your notes",
+      "before": "bath fan replace 180, new switch 45, 2 hr labor incl, can do tue or thu",
+      "afterLabel": "AI draft",
+      "after": "Hi Sam, thanks for having me out. Here's the estimate: replace bathroom fan $180, new switch $45, total $225, labor included (about 2 hours). I can do Tuesday or Thursday. Which works better?"
+    },
+    {
+      "type": "list",
+      "title": "Before you *hit send*",
+      "items": [
+        "Check every number against your notes",
+        "Add anything only you know (parking, pets, access)",
+        "Save the prompt so it's ready next time"
+      ]
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "caption": "Try this today: turn messy job notes into a clean estimate email.\n\nPaste the prompt from slide 2 into ChatGPT, Claude or Gemini, then paste your notes exactly as you wrote them. Slide 3 shows what comes back.\n\nOne rule: always check the numbers before you hit send. AI writes the email, you own the prices.\n\nSave this for your next quote.\n\nWant to see where AI could save you time? Get a free 20-minute AI checkup at wickedsimpleai.com (link in bio).\n\nHablo español · Falo português",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}

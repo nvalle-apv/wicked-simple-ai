@@ -1,0 +1,38 @@
+{
+  "id": "07-your-language",
+  "slot": "Plain-English explainer",
+  "publish": "2027-01-05",
+  "alt": "Carousel in English, Spanish and Portuguese: AI help in your language. Nic offers the free 20-minute AI checkup in English, Spanish or Portuguese.",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Hablo español · Falo português",
+      "title": "AI help in *your language*",
+      "sub": "English, Spanish or Portuguese. Same help, same free checkup."
+    },
+    {
+      "type": "point",
+      "lang": "es",
+      "title": "Hablo *español*",
+      "body": "¿Tiene un negocio en el North Shore? Le ayudo a usar la inteligencia artificial para responder reseñas, preparar presupuestos y ganar horas cada semana."
+    },
+    {
+      "type": "point",
+      "lang": "pt",
+      "title": "Falo *português*",
+      "body": "Tem um negócio no North Shore? Eu ajudo você a usar inteligência artificial para responder avaliações, preparar orçamentos e ganhar horas toda semana."
+    },
+    {
+      "type": "cta",
+      "title": "Free checkup, *gratis, grátis*",
+      "sub": "20 minutes in the language you're most comfortable in."
+    }
+  ],
+  "caption": "AI help in your language.\n\nI work with North Shore businesses in English, Spanish or Portuguese. Same help, same free 20-minute AI checkup.\n\n🇪🇸 ¿Tiene un negocio en el North Shore? Le ayudo a usar la IA para responder reseñas, preparar presupuestos y ganar horas cada semana. Revisión gratis de 20 minutos.\n\n🇧🇷 Tem um negócio no North Shore? Eu ajudo você a usar IA para responder avaliações, preparar orçamentos e ganhar horas toda semana. Avaliação grátis de 20 minutos.\n\nwickedsimpleai.com (link in bio)",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}

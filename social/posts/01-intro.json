@@ -1,0 +1,45 @@
+{
+  "id": "01-intro",
+  "slot": "Launch",
+  "publish": "2026-12-28",
+  "alt": "Wicked Simple AI intro carousel. Photo of Nic Valle, owner, with the headline: I help North Shore businesses get hours back. Following slides list what he helps with and how he works.",
+  "slides": [
+    {
+      "type": "photo",
+      "eyebrow": "Hi, I'm Nic",
+      "title": "I help North Shore businesses get *hours back.*",
+      "photo": "assets/nic-valle.jpg",
+      "sub": "Owner of Wicked Simple AI. Local, plain English, no jargon."
+    },
+    {
+      "type": "list",
+      "title": "What that *looks like*",
+      "items": [
+        "Review replies in minutes, not evenings",
+        "Estimates and follow-up emails drafted for you",
+        "Your team using ChatGPT or Claude with confidence",
+        "One annoying task, *automated*"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "How I *work*",
+      "items": [
+        "Plain English. No jargon.",
+        "One-time packages. No contracts.",
+        "By video call or in person on the North Shore",
+        "If AI won't help you, *I'll tell you that too.*"
+      ]
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "caption": "Hi, I'm Nic Valle, owner of Wicked Simple AI.\n\nI help small businesses around the North Shore use AI for the everyday stuff that eats your evenings: review replies, estimates, follow-up emails, scheduling. No jargon, no contracts, no robot talk. I keep it wicked simple.\n\nIf AI won't help your business, I'll tell you that too.\n\nOn this account I'll share practical things you can try yourself each week, plus a look at how I set things up.\n\nWant to see where AI could save you time? Get a free 20-minute AI checkup at wickedsimpleai.com (link in bio).\n\nHablo español · Falo português",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}

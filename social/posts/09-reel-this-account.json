@@ -1,0 +1,22 @@
+{
+  "id": "09-reel-this-account",
+  "slot": "Behind the scenes (reel)",
+  "publish": "2027-01-09",
+  "alt": "Reel cover: I built a system that runs this account.",
+  "slides": [
+    {
+      "type": "reel-cover",
+      "eyebrow": "Behind the scenes",
+      "title": "I built a system that runs *this account*",
+      "sub": "15 minutes a week. Here's how."
+    }
+  ],
+  "script": "# Reel script: \"I built a system that runs this account\" (about 40 seconds)\n\nFilm vertically on your phone, natural light, talking to camera. Add the cover image (01.jpg) as the reel cover.\n\n| Time | On screen | You say |\n| --- | --- | --- |\n| 0-3s | You, close up | \"This Instagram account mostly runs itself. Here's how.\" |\n| 3-10s | Screen recording: the weekly drafts arriving | \"Every Friday, AI drafts next week's posts for me, in my brand and my voice.\" |\n| 10-18s | Scroll through the slides | \"It writes the captions and builds the slides. Like this one.\" |\n| 18-26s | You, tapping approve on your phone | \"Then I spend about 15 minutes reading, fixing and approving. Nothing goes out without me.\" |\n| 26-33s | The scheduled posts in Meta Business Suite | \"Approved posts schedule themselves for the week.\" |\n| 33-40s | You, close up | \"That's the kind of thing I set up for local businesses. Free 20-minute checkup, link in bio.\" |\n\nText on screen at the end: Free 20-minute AI checkup · wickedsimpleai.com\n",
+  "caption": "This account mostly runs itself.\n\nEvery Friday, AI drafts the next week's posts: captions, slides, the lot. I spend about 15 minutes reading, fixing and approving. Nothing goes out without me.\n\nThat's the whole idea behind Wicked Simple AI: let the computer do the busywork, keep the human in charge.\n\nIf there's a weekly chore in your business you'd like to hand off, I'd love to hear about it.\n\nWant to see where AI could save you time? Get a free 20-minute AI checkup at wickedsimpleai.com (link in bio).\n\nHablo español · Falo português",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}
