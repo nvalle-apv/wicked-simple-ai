@@ -1,0 +1,41 @@
+{
+  "id": "05-review-before-after",
+  "slot": "Before and after",
+  "publish": "2027-01-02",
+  "alt": "Carousel: Same review, better reply. A sample five-star review for a plumber, a generic reply, and a specific reply written with AI, with three reasons the second one works.",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Before and after",
+      "title": "Same review. *Better reply.*",
+      "sub": "What a 60-second AI draft looks like next to the usual \"Thanks!\""
+    },
+    {
+      "type": "compare",
+      "contextLabel": "Sample review (not a real customer)",
+      "context": "\"Mike fixed our kitchen faucet. On time and cleaned up after. Pricey but worth it.\" ★★★★★",
+      "before": "Thanks for the review!",
+      "after": "Thanks so much, Dana! Glad Mike showed up on time and left your kitchen clean. We know repairs aren't cheap, so it means a lot that you felt it was worth it. We're here whenever you need us."
+    },
+    {
+      "type": "list",
+      "title": "Why the second one *works*",
+      "items": [
+        "Uses her name",
+        "Mentions a real detail: on time, cleaned up",
+        "Answers \"pricey\" honestly instead of ignoring it",
+        "Invites her back"
+      ]
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "caption": "Same review, two replies.\n\n\"Thanks for the review!\" is fine. But the second reply uses her name, mentions what she actually said, answers the \"pricey\" comment honestly, and invites her back. Future customers read those replies too.\n\nThe second one took about a minute with AI, then a quick read-through.\n\n(The review is a made-up example, not a real customer.)\n\nThe prompt is in my last post if you want to try it.\n\nWant to see where AI could save you time? Get a free 20-minute AI checkup at wickedsimpleai.com (link in bio).\n\nHablo español · Falo português",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}

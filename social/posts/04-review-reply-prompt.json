@@ -1,0 +1,45 @@
+{
+  "id": "04-review-reply-prompt",
+  "slot": "Try this today",
+  "publish": "2026-12-31",
+  "alt": "Carousel: Reply to a Google review in 60 seconds. Includes a copy-and-paste prompt for ChatGPT, Claude or Gemini, an add-on line for negative reviews, and tips.",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Try this today",
+      "title": "Reply to a Google review in *60 seconds*",
+      "sub": "One prompt. Works in the free versions of ChatGPT, Claude or Gemini."
+    },
+    {
+      "type": "prompt",
+      "title": "Copy this, fill in the blanks",
+      "prompt": "You are the owner of [business name], a [type of business] in [town]. Write a short, warm reply to this Google review. Thank them by first name, mention one specific detail they wrote about, and invite them back. Under 60 words. Don't sound like a robot.\n\nReview: [paste the review]"
+    },
+    {
+      "type": "prompt",
+      "title": "Got a *bad* review?",
+      "label": "Add this line",
+      "prompt": "The review is negative. Apologize without arguing, offer to make it right, and give my phone number: [your number].",
+      "note": "Never post a reply while you're still annoyed. Let AI draft the calm version."
+    },
+    {
+      "type": "list",
+      "title": "Before you *post it*",
+      "items": [
+        "Read every word. You're the one signing it.",
+        "Change one line so it sounds like you.",
+        "Reply to every review, good or bad. People notice."
+      ]
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "caption": "Try this today: reply to a Google review in 60 seconds.\n\nCopy the prompt on slide 2 into ChatGPT, Claude or Gemini (free versions work), fill in the blanks, and paste in the review. Got a bad one? Slide 3 has the extra line that keeps it calm.\n\nAlways read it before you post, and change one line so it sounds like you.\n\nSave this so it's handy next time a review comes in.\n\nWant to see where AI could save you time? Get a free 20-minute AI checkup at wickedsimpleai.com (link in bio).\n\nHablo español · Falo português",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}

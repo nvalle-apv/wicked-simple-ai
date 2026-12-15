@@ -1,0 +1,51 @@
+{
+  "id": "08-safe-customer-info",
+  "slot": "Plain-English explainer",
+  "publish": "2027-01-07",
+  "alt": "Carousel: Is it safe to put customer info into ChatGPT? Be careful, not scared. What never to paste, what's usually fine, and how to turn off training on your chats.",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Plain English",
+      "title": "Is it safe to put customer info into *ChatGPT?*",
+      "sub": "Short answer: be careful, not scared."
+    },
+    {
+      "type": "list",
+      "icon": "no",
+      "title": "Never *paste these*",
+      "items": [
+        "Card or bank numbers",
+        "Social Security numbers",
+        "Passwords or login codes",
+        "Health or medical details"
+      ]
+    },
+    {
+      "type": "list",
+      "title": "Usually *fine*",
+      "items": [
+        "A review that's already public",
+        "Your own job notes and prices",
+        "A draft email with the name swapped for \"the customer\""
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Turn off training on *your chats*",
+      "body": "In ChatGPT: Settings, then Data Controls, then switch off \"Improve the model for everyone.\" Claude and Gemini have similar settings. Business plans keep your data out of training by default."
+    },
+    {
+      "type": "cta",
+      "title": "Want a *safe setup* for your team?",
+      "sub": "I'll set up the tools and a one-page rulebook your staff can actually follow."
+    }
+  ],
+  "caption": "\"Is it safe to put customer info into ChatGPT?\" is the question I hear most.\n\nShort answer: be careful, not scared.\n\nNever paste card numbers, Social Security numbers, passwords or health details. Public reviews, your own notes and drafts with names swapped out are usually fine.\n\nAnd take 30 seconds to turn off training on your chats (slide 4 shows where in ChatGPT).\n\nSend this to the person on your team who uses ChatGPT the most.\n\nWant to see where AI could save you time? Get a free 20-minute AI checkup at wickedsimpleai.com (link in bio).\n\nHablo español · Falo português",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}
