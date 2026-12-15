@@ -2,40 +2,34 @@
   "id": "01-intro",
   "slot": "Launch",
   "publish": "2026-12-28",
-  "alt": "Wicked Simple AI intro carousel. Photo of Nic Valle, owner, with the headline: I help North Shore businesses get hours back. Following slides list what he helps with and how he works.",
+  "alt": "Wicked Simple AI intro carousel: Practical AI tips for busy local businesses. What you'll find on this account and who is behind it.",
   "slides": [
     {
-      "type": "photo",
-      "eyebrow": "Hi, I'm Nic",
-      "title": "I help North Shore businesses get *hours back.*",
-      "photo": "assets/nic-valle.jpg",
-      "sub": "Owner of Wicked Simple AI. Local, plain English, no jargon."
+      "type": "cover",
+      "eyebrow": "Hello, North Shore",
+      "title": "Practical AI tips for *busy local businesses*",
+      "sub": "One useful thing a week, in plain English."
     },
     {
       "type": "list",
-      "title": "What that *looks like*",
+      "title": "What you'll *find here*",
       "items": [
-        "Review replies in minutes, not evenings",
-        "Estimates and follow-up emails drafted for you",
-        "Your team using ChatGPT or Claude with confidence",
-        "One annoying task, *automated*"
+        "Prompts you can copy and use today",
+        "Before-and-after examples",
+        "Plain answers to common AI questions",
+        "How I automate my own *busywork*"
       ]
     },
     {
-      "type": "list",
-      "title": "How I *work*",
-      "items": [
-        "Plain English. No jargon.",
-        "One-time packages. No contracts.",
-        "By video call or in person on the North Shore",
-        "If AI won't help you, *I'll tell you that too.*"
-      ]
+      "type": "point",
+      "title": "Who's *behind this*",
+      "body": "I'm Nic, a North Shore local. I help small businesses use AI for everyday work like reviews, quotes and email. No jargon, *no robot talk*, and honest about where AI doesn't help."
     },
     {
       "type": "cta"
     }
   ],
-  "caption": "Hi, I'm Nic Valle, owner of Wicked Simple AI.\n\nI help small businesses around the North Shore use AI for the everyday stuff that eats your evenings: review replies, estimates, follow-up emails, scheduling. No jargon, no contracts, no robot talk. I keep it wicked simple.\n\nIf AI won't help your business, I'll tell you that too.\n\nOn this account I'll share practical things you can try yourself each week, plus a look at how I set things up.\n\nWant to see where AI could save you time? Get a free 20-minute AI checkup at wickedsimpleai.com (link in bio).\n\nHablo español · Falo português",
+  "caption": "Hello, North Shore.\n\nThis account is for busy business owners who keep hearing about AI and want to know what it's actually good for. Each week I'll share one practical thing: a prompt you can copy, a before-and-after, or a plain answer to a common question. Wicked simple, no jargon.\n\nI'm Nic, a local who helps small businesses use AI for everyday work like review replies, quotes and email.\n\nFollow along, and send it to someone who'd find it useful.\n\nwickedsimpleai.com\nHablo español · Falo português",
   "hashtags": [
     "#NorthShoreMA",
     "#SmallBusiness",

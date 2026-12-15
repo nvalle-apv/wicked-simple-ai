@@ -1,0 +1,46 @@
+{
+  "id": "03-saved-replies",
+  "slot": "Try this today",
+  "publish": "2026-12-30",
+  "alt": "Carousel: Stop typing the same answers. A prompt that turns your most-asked customer questions into ready-to-paste replies, with an example and tips.",
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Try this today",
+      "title": "Stop typing the *same answers*",
+      "sub": "Turn your most-asked customer questions into replies you can paste in seconds."
+    },
+    {
+      "type": "prompt",
+      "title": "Copy this, fill in the blanks",
+      "prompt": "I run [type of business] in [town]. Here are the questions customers ask me most, with my rough answers. Turn each into a short, friendly reply I can paste into a text or email. Keep my facts and prices exactly as written.\n\n[paste your questions and rough answers]"
+    },
+    {
+      "type": "compare",
+      "title": "What *comes back*",
+      "beforeLabel": "Your rough answer",
+      "before": "do you do weekends? sat yes til 2, no sun, emergency calls extra",
+      "afterLabel": "Ready-to-paste reply",
+      "after": "Yes, we're open Saturdays until 2pm. We're closed Sundays, but we do take emergency calls for an extra fee. Want me to check a time for you?"
+    },
+    {
+      "type": "list",
+      "title": "Where to *keep them*",
+      "items": [
+        "A note on your phone, pinned to the top",
+        "Text shortcuts (iPhone: Settings, General, Keyboard, Text Replacement)",
+        "Saved replies in Gmail or your booking app"
+      ]
+    },
+    {
+      "type": "cta"
+    }
+  ],
+  "caption": "Try this today: stop typing the same answers.\n\nList the 5 to 10 questions customers ask you most, jot a rough answer next to each, and paste them into ChatGPT, Claude or Gemini with the prompt on slide 2. You get clean replies you can save and paste in seconds.\n\nCheck the facts and prices before you save them. Then keep them somewhere handy (slide 4).\n\nSave this for the next slow afternoon.\n\nwickedsimpleai.com\nHablo español · Falo português",
+  "hashtags": [
+    "#NorthShoreMA",
+    "#SmallBusiness",
+    "#SalemMA",
+    "#AIforSmallBusiness"
+  ]
+}

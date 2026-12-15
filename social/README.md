@@ -17,16 +17,18 @@ Needs Node 18+ and Playwright (`npm i -g playwright && npx playwright install ch
 | Monday | Try this today | Carousel with a copy-and-paste prompt |
 | Tuesday | Before and after | Carousel comparing a plain and an AI-drafted version |
 | Thursday | Plain-English explainer | Carousel or single image |
-| Saturday | Behind the scenes | Short reel, with a cover from `reel-cover` |
+| Saturday | Behind the scenes | Short screen-recording reel (no face), with a cover from `reel-cover` |
 
 ## Slide types
 
 `cover`, `photo`, `point`, `list` (`"icon": "no"` for a don't-list), `prompt`, `compare`, `cta` (navy closing slide) and `reel-cover`. In any text, `*phrase*` is the orange highlight in headlines and bold navy in body text, and `[placeholder]` is highlighted inside prompts.
 
-Brand rules come from the Wicked Simple AI design system: cream background, navy ink, orange as the only accent, Bricolage Grotesque headlines, Inter text, and every post ends on the navy slide with the free 20-minute AI checkup.
+Brand rules come from the Wicked Simple AI design system: cream background, navy ink, orange as the only accent, Bricolage Grotesque headlines, Inter text, and every post ends on a quiet navy sign-off slide with the website.
 
 ## Content rules
 
+- Useful first, not salesy: no offers or calls to book in the slides or captions, just the website at the end.
+- No photos or video of Nic.
 - No invented clients, results or stats. Example reviews and notes are labelled as samples.
 - Check tool instructions (menu names, settings) before posting; they change often.
 - `social/` is left out of the website deploy (`.vercelignore`), so drafts never go public on wickedsimpleai.com.

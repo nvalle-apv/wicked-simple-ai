@@ -71,8 +71,7 @@ ul.items li svg{flex:none;width:48px;height:48px;margin-top:2px}
 .inverse .title{color:${C.white}}
 .inverse .title em{color:${C.orange}}
 .inverse .sub{color:${C.fog}}
-.btn{display:inline-block;background:${C.orange};color:${C.navy};font-weight:700;font-size:40px;padding:28px 44px;border-radius:12px;margin-top:56px;align-self:flex-start}
-.url{font-family:'Bricolage Grotesque';font-weight:800;font-size:56px;letter-spacing:-.01em;margin-top:48px}
+.url{font-family:'Bricolage Grotesque';font-weight:800;font-size:60px;letter-spacing:-.01em;margin-top:72px}
 .langs{font-size:32px;color:${C.peach};margin-top:24px;font-weight:500}
 `;
 
@@ -143,10 +142,10 @@ const bodies = {
     </div>
     ${s.note ? `<p class="note">${md(s.note)}</p>` : ''}`,
 
+  // Closing slide: a quiet sign-off, not a sales pitch.
   cta: (s) => `
-    ${title(s.title || 'Want this set up *for you?*', s.size || 104, 64)}
-    <p class="sub">${md(s.sub || 'I help North Shore businesses use AI for the everyday stuff, in plain English.')}</p>
-    <span class="btn">Free 20-minute AI checkup</span>
+    ${title(s.title || 'Found this useful? *Save it* for later.', s.size || 104, 64)}
+    <p class="sub">${md(s.sub || 'Practical AI tips for North Shore businesses, in plain English.')}</p>
     <p class="url">wickedsimpleai.com</p>
     <p class="langs"><span lang="es">Hablo español</span> · <span lang="pt">Falo português</span></p>`,
 

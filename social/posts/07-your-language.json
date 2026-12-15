@@ -2,33 +2,45 @@
   "id": "07-your-language",
   "slot": "Plain-English explainer",
   "publish": "2027-01-05",
-  "alt": "Carousel in English, Spanish and Portuguese: AI help in your language. Nic offers the free 20-minute AI checkup in English, Spanish or Portuguese.",
+  "alt": "Carousel in English, Spanish and Portuguese: AI speaks your customers' language. A prompt for translating customer messages and quotes, with tips in Spanish and Portuguese.",
   "slides": [
     {
       "type": "cover",
       "eyebrow": "Hablo español · Falo português",
-      "title": "AI help in *your language*",
-      "sub": "English, Spanish or Portuguese. Same help, same free checkup."
+      "title": "AI speaks your *customers' language*",
+      "sub": "Reply to customers in Spanish or Portuguese, even if you don't speak it."
+    },
+    {
+      "type": "prompt",
+      "title": "Copy this, fill in the blanks",
+      "prompt": "Translate this message into [Spanish / Portuguese] for a customer. Keep it friendly and simple, the way a local business owner would write it. Keep prices, dates and times exactly the same.\n\n[paste your message]"
     },
     {
       "type": "point",
       "lang": "es",
-      "title": "Hablo *español*",
-      "body": "¿Tiene un negocio en el North Shore? Le ayudo a usar la inteligencia artificial para responder reseñas, preparar presupuestos y ganar horas cada semana."
+      "title": "En *español*",
+      "body": "Puede escribirle a ChatGPT, Claude o Gemini en español y le responden en español. Úselo para presupuestos, recordatorios y respuestas a clientes."
     },
     {
       "type": "point",
       "lang": "pt",
-      "title": "Falo *português*",
-      "body": "Tem um negócio no North Shore? Eu ajudo você a usar inteligência artificial para responder avaliações, preparar orçamentos e ganhar horas toda semana."
+      "title": "Em *português*",
+      "body": "Você pode escrever para o ChatGPT, Claude ou Gemini em português e eles respondem em português. Use para orçamentos, lembretes e respostas a clientes."
     },
     {
-      "type": "cta",
-      "title": "Free checkup, *gratis, grátis*",
-      "sub": "20 minutes in the language you're most comfortable in."
+      "type": "list",
+      "title": "Keep it *right*",
+      "items": [
+        "Double-check prices, dates and addresses",
+        "Ask a fluent friend to check anything important",
+        "Keep it short. Simple sentences translate best."
+      ]
+    },
+    {
+      "type": "cta"
     }
   ],
-  "caption": "AI help in your language.\n\nI work with North Shore businesses in English, Spanish or Portuguese. Same help, same free 20-minute AI checkup.\n\n🇪🇸 ¿Tiene un negocio en el North Shore? Le ayudo a usar la IA para responder reseñas, preparar presupuestos y ganar horas cada semana. Revisión gratis de 20 minutos.\n\n🇧🇷 Tem um negócio no North Shore? Eu ajudo você a usar IA para responder avaliações, preparar orçamentos e ganhar horas toda semana. Avaliação grátis de 20 minutos.\n\nwickedsimpleai.com (link in bio)",
+  "caption": "AI speaks your customers' language.\n\nIf customers message you in Spanish or Portuguese, ChatGPT, Claude or Gemini can help you reply clearly, even if you don't speak it. Use the prompt on slide 2 for quotes, reminders and replies. Always double-check prices and dates.\n\n🇪🇸 Puede escribirle a la IA en español y le responde en español. Úsela para presupuestos, recordatorios y respuestas a clientes.\n\n🇧🇷 Você pode escrever para a IA em português e ela responde em português. Use para orçamentos, lembretes e respostas a clientes.\n\nwickedsimpleai.com\nHablo español · Falo português",
   "hashtags": [
     "#NorthShoreMA",
     "#SmallBusiness",
