@@ -31,7 +31,7 @@ After that, every push to `main` redeploys automatically.
 
 - Prices, packages and copy are plain text in `index.html`.
 - Checkup buttons are `mailto:hello@wickedsimpleai.com` links, so their wording says "get" / "get in touch", never "book" (same as the print QR caption, "Scan to get in touch"). If a booking page is added later, replace those `href`s and the wording can change to "Book".
-- Instagram and Google Business Profile links: the footer has a commented-out `<ul class="social">`. When an account exists, uncomment its line, paste the URL, and add the same URL to `"sameAs"` in the JSON-LD.
+- Social links: Instagram (`@wickedsimpleai`) is live in the footer `<ul class="social">` and in `"sameAs"` in the JSON-LD. The Google reviews link is still commented out in that list. To add it, uncomment its line, paste the URL, and add the same URL to `"sameAs"`.
 - Brand rules (colors, type, wording, "Owner" title, prices) come from the Wicked Simple AI design system; keep the site, business card and flyer saying the same things.
 - The card QR points to `/?utm_source=card` and the flyer QR to `/?utm_source=flyer`. Keep those query strings working (no redirects that drop them) so visits from print can be counted once analytics is on.
 - Update `lastmod` in `sitemap.xml` after meaningful content changes.
