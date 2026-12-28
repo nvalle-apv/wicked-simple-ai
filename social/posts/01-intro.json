@@ -8,7 +8,7 @@
       "type": "cover",
       "eyebrow": "Hello, North Shore",
       "title": "Practical AI tips for *busy local businesses*",
-      "sub": "One useful thing a week, in plain English."
+      "sub": "Useful things every week, in plain English."
     },
     {
       "type": "list",
@@ -26,10 +26,12 @@
       "body": "I'm Nic, a North Shore local. I help small businesses use AI for everyday work like reviews, quotes and email. No jargon, *no robot talk*, and honest about where AI doesn't help."
     },
     {
-      "type": "cta"
+      "type": "cta",
+      "title": "Sound useful? *Follow* along.",
+      "sub": ""
     }
   ],
-  "caption": "Hello, North Shore.\n\nThis account is for busy business owners who keep hearing about AI and want to know what it's actually good for. Each week I'll share one practical thing: a prompt you can copy, a before-and-after, or a plain answer to a common question. Wicked simple, no jargon.\n\nI'm Nic, a local who helps small businesses use AI for everyday work like review replies, quotes and email.\n\nFollow along, and send it to someone who'd find it useful.\n\nwickedsimpleai.com\nHablo español · Falo português",
+  "caption": "Hello, North Shore.\n\nThis account is for busy business owners who keep hearing about AI and want to know what it's actually good for. Each week I'll share a few practical things: a prompt you can copy, a before-and-after, or a plain answer to a common question. Wicked simple, no jargon.\n\nI'm Nic, a local who helps small businesses use AI for everyday work like review replies, quotes and email.\n\nFollow along, and send it to someone who'd find it useful.\n\nwickedsimpleai.com\nHablo español · Falo português",
   "hashtags": [
     "#NorthShoreMA",
     "#SmallBusiness",

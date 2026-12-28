@@ -13,7 +13,7 @@
     {
       "type": "compare",
       "contextLabel": "Sample review (not a real customer)",
-      "context": "\"Mike fixed our kitchen faucet. On time and cleaned up after. Pricey but worth it.\" ★★★★★",
+      "context": "\"Mike fixed our kitchen faucet. On time and cleaned up after. Pricey but worth it.\" ★★★★★ Dana",
       "before": "Thanks for the review!",
       "after": "Thanks so much, Dana! Glad Mike showed up on time and left your kitchen clean. We know repairs aren't cheap, so it means a lot that you felt it was worth it. We're here whenever you need us."
     },
