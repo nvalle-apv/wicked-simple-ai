@@ -100,6 +100,8 @@ const promptText = (s) => md(s).replace(/\[([^\]]+)\]/g, '<span class="slot">[$1
 
 const title = (s, max = 112, min = 64) => `<h1 class="title fit" data-max="${max}" data-min="${min}">${md(s)}</h1>`;
 
+const CTA_SUB = 'And save this one for later.';
+
 const bodies = {
   cover: (s) => `
     ${s.eyebrow ? `<p class="eyebrow">${md(s.eyebrow)}</p>` : ''}
@@ -142,10 +144,10 @@ const bodies = {
     </div>
     ${s.note ? `<p class="note">${md(s.note)}</p>` : ''}`,
 
-  // Closing slide: a quiet sign-off, not a sales pitch.
+  // Closing slide: a quiet sign-off, not a sales pitch. "sub": "" leaves the small line out.
   cta: (s) => `
-    ${title(s.title || 'Found this useful? *Save it* for later.', s.size || 104, 64)}
-    <p class="sub">${md(s.sub || 'Practical AI tips for North Shore businesses, in plain English.')}</p>
+    ${title(s.title || 'Found this useful? *Follow* for more.', s.size || 104, 64)}
+    ${(s.sub ?? CTA_SUB) ? `<p class="sub">${md(s.sub ?? CTA_SUB)}</p>` : ''}
     <p class="url">wickedsimpleai.com</p>
     <p class="langs"><span lang="es">Hablo español</span> · <span lang="pt">Falo português</span></p>`,
 
