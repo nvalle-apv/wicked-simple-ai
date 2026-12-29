@@ -9,6 +9,7 @@ No build step: plain HTML/CSS, self-hosted fonts. Vercel serves the repo root as
 | Path | What it is |
 |---|---|
 | `index.html` | The whole site (styles inline) |
+| `sample-report.html` | Sample free business report for a made-up business, linked from the free checkup card (noindex) |
 | `404.html` | Not-found page |
 | `assets/` | Headshot and self-hosted fonts (Bricolage Grotesque, Inter – both SIL OFL) |
 | `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`, `icon-512.png` | Spark-and-wave icon |
